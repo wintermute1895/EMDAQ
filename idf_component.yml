@@ -1,0 +1,4 @@
+version: "0.1.0"
+description: "EMDAQ — Edge Multimodal Data Acquisition core for constrained devices"
+dependencies:
+  idf: ">=5.1"
